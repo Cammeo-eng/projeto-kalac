@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Projeto Kalac, o Cluster</title>
+<meta name="claude:search" content="Página de lançamento e pré-venda do livro Projeto Kalac, o Cluster, de Zazá JS. O livro aparece em 3D, gira ao arrastar e leva para a compra. Tem máscara holográfica de partículas, livro desmontado com a ficha da edição, brindes, metas, contagem regressiva e preço. Visual futurista escuro, ciano e vermelho. Também: landing page de livro, site de autora.">
+<meta name="description" content="Pré-venda da edição de luxo de Projeto Kalac, o Cluster, de Zazá JS, pela Editora Flyve. R$ 124,90 até 01/02/2027.">
+<meta property="og:type" content="website"><meta property="og:title" content="Projeto Kalac, o Cluster"><meta property="og:description" content="Pré-venda da edição de luxo, de Zazá JS, pela Editora Flyve.">
+<meta property="og:url" content="https://cammeo-eng.github.io/projeto-kalac/"><meta property="og:image" content="https://cammeo-eng.github.io/projeto-kalac/img/compartilhar.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23040812' d='M0 0h32v32H0z'/%3E%3Cpath d='M9 5v22M23 5v7l-5 4 5 4v7M14 16h4' fill='none' stroke='%2374eef0' stroke-width='4'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="cluster.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Syne:wght@600;700&display=swap">
+<style>
+@font-face{font-family:Cluster;src:url(cluster.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--night:#040812;--cyan:#74eef0;--red:#b4202b;--ink:#eaf4f8;--soft:#b3c8d6;--thread:#ff3440}
+*{box-sizing:border-box;min-width:0}html{background:var(--night);scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:Cluster,"Trebuchet MS",sans-serif;font-weight:400;line-height:1.16;margin:0;text-transform:uppercase;text-wrap:balance}
+h1,h2{text-shadow:0 0 22px #74eef08c}h2{font-size:clamp(27px,3.9vw,46px)}h3,.rot{font:700 20px/1.25 Syne,Figtree,sans-serif;margin:0}
+p{margin:0;max-width:58ch}img{display:block;max-width:100%;height:auto}a{color:inherit}section,header{position:relative}
+.in{max-width:1200px;margin:auto;padding-inline:max(5vw,20px);position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 30px;background:var(--cyan);color:#03131a;font:700 18px/1.2 Syne,Figtree,sans-serif;text-decoration:none;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);transition:background .2s}
+.btn:hover{background:#fff}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#cena{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.palco{position:relative;display:block}.palco>img{display:none;position:absolute;inset:0;margin:auto;max-height:90%;width:auto}.sem3d .palco>img{display:block}.sem3d #cena{display:none}
+.pega{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;text-decoration:none}.pega:active{cursor:grabbing}
+.dica{position:absolute;left:0;right:0;bottom:0;text-align:center;font-size:15px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body><canvas id="cena" aria-hidden="true"></canvas>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:#040812e0;border-bottom:1px solid #74eef040}
+nav .in{display:flex;align-items:center;gap:26px;min-height:62px}nav b{font:400 21px Cluster,sans-serif;margin-right:auto;color:var(--cyan)}
+nav a{text-decoration:none;padding-block:12px}nav a:not(.btn):hover{color:var(--cyan)}nav .btn{min-height:44px;padding:8px 20px;font-size:16px}
+@media(max-width:760px){nav a:not(.btn){display:none}}
+#topo .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;min-height:min(860px,calc(100svh - 62px));gap:20px}
+#topo .palco{height:min(780px,calc(100svh - 90px))}
+h1{font-size:clamp(38px,5.6vw,74px);position:relative}h1 small{display:block;font-size:.46em;margin-top:.35em;color:var(--cyan)}
+h1 span{position:relative;display:inline-block}
+h1 span::before,h1 span::after{content:attr(data-t);position:absolute;inset:0;opacity:0;text-shadow:none}
+h1 span::before{color:#ff3440;animation:gl 5s steps(1) infinite}h1 span::after{color:#36e6ff;animation:gl 5s steps(1) .09s infinite reverse}
+@keyframes gl{0%,90%,100%{opacity:0}91%{opacity:.9;transform:translate(-9px,2px);clip-path:inset(12% 0 62% 0)}93%{opacity:.9;transform:translate(8px,-1px);clip-path:inset(58% 0 18% 0)}95%{opacity:.9;transform:translate(-5px,0);clip-path:inset(36% 0 44% 0)}97%{opacity:0}}
+#topo p{margin-top:22px;font-size:19px}.compra{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:30px}
+.compra .num{font-size:34px}.compra s,.de{display:block;font:500 16px Figtree,sans-serif;color:var(--soft)}#topo .nota{font-size:15px;color:var(--soft)}
+@media(max-width:760px){#topo .in{grid-template-columns:minmax(0,1fr);gap:8px;padding-bottom:40px}#topo .palco{order:-1;height:min(48svh,430px)}h1{font-size:min(11.4vw,60px)}#topo p{margin-top:16px;font-size:18px}.compra{margin-top:20px}}
+</style>
+<nav aria-label="Principal"><div class="in"><b>Kalac</b><a href="#historia">História</a><a href="#tropes">Tropes</a><a href="#edicao">Edição</a><a href="#brindes">Brindes</a><a class="btn" data-loja href="https://flyve.com.br/1559/projeto-kalac-o-cluster-edicao-de-luxo">Pré-venda</a></div></nav>
+<header id="topo"><div class="in"><div>
+<h1><span data-t="Projeto">Projeto</span> <span data-t="Kalac">Kalac</span><small>O Cluster</small></h1>
+<p>O novo romance de Zazá JS está em pré-venda, em edição de luxo, só na Editora Flyve.</p>
+<div class="compra"><div class="num"><s>R$ 179,90</s>R$ 124,90</div><a class="btn" data-loja href="https://flyve.com.br/1559/projeto-kalac-o-cluster-edicao-de-luxo">Comprar na pré-venda</a></div>
+<p class="nota">Preço promocional até 01/02/2027. Livro para maiores de 18 anos.</p></div>
+<a class="palco pega" data-cena="livro" data-loja href="https://flyve.com.br/1559/projeto-kalac-o-cluster-edicao-de-luxo" draggable="false" aria-label="Livro em 3D. Comprar na Editora Flyve"><img src="img/livro.webp" alt=""><span class="dica">Arraste para girar. Toque para comprar.</span></a>
+</div></header>
+
+<style>
+#historia .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;min-height:100svh;padding-block:60px}
+#historia .palco{height:min(80svh,720px)}#historia p{margin-top:20px}
+@media(max-width:760px){#historia .in{grid-template-columns:minmax(0,1fr);gap:10px;padding-block:30px 70px}#historia .palco{height:56svh}}
+</style>
+<section id="historia"><div class="in"><div class="palco" data-cena="mascara" role="img" aria-label="Holograma da máscara quebrada que aparece na contracapa"></div><div>
+<h2>Benjamin Bauer foi roubado pelo melhor amigo</h2>
+<p>Ele é CEO de uma das maiores empresas de segurança cibernética da Ásia, e o golpe veio de dentro: quem roubou foi Kang Jun, seu sócio. Com a empresa perto de quebrar, Benjamin quer tudo de volta, mesmo que a busca acabe expondo os segredos dele também.</p>
+<p>Para ganhar tempo, ele procura ajuda num concurso da própria empresa. Só uma pessoa passa no teste: Jie Joseph K., um jornalista insolente que ninguém sabe direito o que faz ali. Os dois não se suportam, se desejam e agora dependem um do outro.</p>
+</div></div></section>
+
+<style>
+#tropes{background:linear-gradient(#0000 50%,#0000001f 50%) 0 0/100% 5px,var(--red);overflow:clip}
+#tropes h2{text-shadow:none}#tropes .in{min-height:660px;padding-block:80px 110px;z-index:2}
+#tropes ul{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:16px;justify-items:start;width:min(100%,540px)}
+#tropes li{font:700 clamp(18px,2vw,23px)/1.2 Syne,sans-serif;background:#3d0910;border:3px dashed #2f6fd0;border-radius:10px;padding:12px 20px;box-shadow:8px 8px 0 #74d4d8a6}
+#tropes li:nth-child(even){margin-left:clamp(0px,4vw,56px)}
+.casal{position:absolute;right:0;bottom:0;width:min(52vw,760px);z-index:1}.casal img{width:100%}
+.casal::after{content:"";position:absolute;left:-60vw;right:0;bottom:0;height:11%;background:#8d141f;clip-path:polygon(0 100%,100% 0,100% 100%)}
+@media(max-width:860px){#tropes .in{min-height:0;padding-block:60px 24px}.casal{position:relative;width:100%;max-width:560px;margin-left:auto}}
+</style>
+<section id="tropes"><div class="in"><h2>Tropes</h2><ul><li>Enemies to lovers</li><li>Casamento fake</li><li>CEO frio vs. engraçadinho</li><li>Aproximação forçada</li><li>Hackers</li><li>Enigmas, segredos e jogos de poder</li></ul></div>
+<div class="casal"><img src="img/casal.webp" width="860" height="661" alt="Ilustração dos dois protagonistas de mãos dadas, se encarando"></div></section>
+
+<style>
+#edicao .in{padding-block:80px;min-height:100svh}#edicao h2{text-align:center}
+.mont{position:relative;display:grid;grid-template-columns:1fr 1.5fr 1fr;align-items:center;margin-top:10px}
+.mont .palco{grid-column:2;grid-row:1;height:min(72svh,640px)}.mont ul{list-style:none;margin:0;padding:0;display:grid;gap:56px;grid-row:1;position:relative;z-index:1}
+.mont ul:first-of-type{text-align:right}.mont li span{display:block;color:var(--soft);font-size:16px}.mont .num{font-size:54px;line-height:1.1;color:var(--cyan)}
+#fios{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;fill:none;stroke:var(--cyan);stroke-width:1.5}#fios circle{fill:var(--cyan);stroke:none}
+@media(max-width:860px){.mont{grid-template-columns:1fr 1fr;gap:26px 20px;align-items:start}.mont .palco{grid-column:span 2;grid-row:1;height:44svh}.mont ul{grid-row:2;gap:26px}.mont ul:first-of-type{text-align:left}#fios{display:none}.mont h3{font-size:18px}}
+</style>
+<section id="edicao"><div class="in"><h2>Por dentro da edição de luxo</h2><div class="mont">
+<ul><li data-a="0"><h3>Capa dura</h3><span>Ilustrada na frente, na lombada e no verso.</span></li><li data-a="1"><h3>Hot stamping em prata</h3><span>Acabamento metálico.</span></li><li data-a="2"><div class="num">610</div><h3>páginas</h3><span>16 x 23 cm, papel amarelado.</span></li></ul>
+<a class="palco pega" data-cena="aberto" data-loja href="https://flyve.com.br/1559/projeto-kalac-o-cluster-edicao-de-luxo" draggable="false" aria-label="Livro desmontado em 3D. Comprar na Editora Flyve"><img src="img/livro.webp" alt=""></a>
+<ul><li data-a="3"><h3>Folha de guarda</h3><span>Ilustrada.</span></li><li data-a="4"><h3>Pintura trilateral digital</h3><span>Circuitos nas três bordas.</span></li><li data-a="5"><h3>Artes internas</h3><span>Ilustrações no miolo.</span></li></ul>
+<svg id="fios" aria-hidden="true"></svg></div></div></section>
+
+<style>
+#brindes{background:radial-gradient(70% 60% at 30% 45%,#17466b,#0a1b30 70%,#081425)}
+#brindes .in{padding-block:clamp(64px,8vw,110px)}
+.mesa{display:grid;grid-template-columns:1.35fr 1fr;gap:40px 70px;align-items:center;margin-top:34px}.mesa figure{margin:0}.mesa figcaption{margin-top:20px;color:var(--soft)}.mesa h3{color:var(--ink);font-size:22px}
+.holo{position:relative;padding-bottom:34px}.holo img{position:relative;filter:drop-shadow(0 0 12px #74eef099)}
+.holo::before{content:"";position:absolute;left:4%;right:4%;bottom:0;height:60px;border-radius:50%;border:2px solid #74eef0b3;background:radial-gradient(closest-side,#74eef066,transparent);box-shadow:0 0 26px #74eef066,inset 0 0 20px #74eef055}
+.lado{display:grid;gap:44px}.lado .holo{width:min(100%,330px)}
+@media(max-width:760px){.mesa{grid-template-columns:minmax(0,1fr)}.lado .holo{width:min(80%,300px)}}
+#metas{background:#0a0f24}#metas .in{padding-block:clamp(60px,7vw,100px)}
+.trilha{position:relative;height:14px;margin:56px 0 26px;background:repeating-linear-gradient(90deg,#2a5f86 0 6px,transparent 6px 12px)}
+.trilha i{position:absolute;inset:0 auto 0 0;background:var(--cyan);box-shadow:0 0 18px var(--cyan)}
+.metas{display:grid;grid-template-columns:1fr 2fr 2fr;margin:0}.metas>div{position:relative;text-align:right;padding-left:12px}.metas>div::before{content:"";position:absolute;right:0;top:-47px;width:28px;height:28px;background:var(--night);border:4px solid var(--thread);transform:rotate(45deg);box-shadow:0 0 16px var(--thread)}
+.metas .num{font-size:clamp(34px,6vw,76px)}.metas p{color:var(--soft);margin-left:auto;max-width:26ch}.st{display:flex;gap:12px;justify-content:flex-end;margin-top:16px}.st img{height:220px;width:auto;max-width:none;filter:drop-shadow(0 0 10px #74eef088)}
+@media(max-width:700px){.trilha{display:none}.metas{grid-template-columns:1fr;gap:34px;margin-top:34px;border-left:4px dashed #2a5f86}.metas>div{text-align:left;padding-left:30px}.metas>div::before{right:auto;left:-16px;top:8px}.metas .num{font-size:52px}.metas p{margin:0}.st{justify-content:flex-start}}
+</style>
+<section id="brindes"><div class="in"><h2>Brindes da pré-venda</h2><div class="mesa">
+<figure><div class="holo"><img src="img/colagem.webp" width="1025" height="890" alt="Pôster com os protagonistas num parque no outono e dois postais ilustrados"></div><figcaption><h3>Pôster A3 e postais</h3>Com ilustrações dos personagens.</figcaption></figure>
+<div class="lado"><figure><div class="holo"><img src="img/pulseira.webp" width="350" height="239" alt="Pulseira de cordão vermelho com nós"></div><figcaption><h3>Pulseira de “casamento falso”</h3>Apenas para os 100 primeiros.</figcaption></figure>
+<figure><div class="holo"><img src="img/pao.webp" width="498" height="208" alt="Marca-páginas em forma de baguete num saquinho assinado pelo cupido"></div><figcaption><h3>Marca-páginas especial</h3>Uma baguete assinada pelo cupido.</figcaption></figure></div></div></div></section>
+<section id="metas"><div class="in"><h2>Conquistas a serem desbloqueadas</h2><div class="trilha"><i id="barra" style="width:0"></i></div>
+<div class="metas"><div><div class="num">100</div><h3>Pulseira</h3><p>Só para os 100 primeiros.</p></div><div><div class="num">300</div><h3>Adesivos chibi</h3><p>Após 300 unidades vendidas.</p><div class="st"><img src="img/chibi1.webp" alt="Adesivo chibi do personagem loiro de terno com uma garrafa"><img src="img/chibi2.webp" alt="Adesivo chibi do personagem de jaqueta de couro com uma baguete"></div></div><div><div class="num">500</div><h3>Autógrafo da autora</h3><p>Após 500 unidades vendidas.</p></div></div></div></section>
+
+<style>
+#comprar .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;min-height:100svh;padding-block:60px}
+#comprar .palco{height:min(80svh,740px)}
+.rel{display:flex;gap:12px;margin:26px 0 34px}.rel div{flex:1;max-width:112px;text-align:center;border:1px solid #74eef080;background:#0a2236c7;padding:12px 4px;font-size:14px;color:var(--soft)}.rel .num{display:block;font-size:clamp(25px,3.4vw,38px);color:var(--ink);line-height:1.2}
+.preco{display:grid;gap:10px;max-width:520px;margin-bottom:30px}.preco div{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:6px 14px;white-space:nowrap}
+.preco div:first-child{background:#42101b;color:#f3c6ca}.preco div:last-child{width:69.4%;min-height:74px;background:var(--cyan);color:#03131a}.preco .antes{font-size:22px;font-weight:700}.preco div:last-child .num{font-size:clamp(25px,3.1vw,36px)}
+@media(max-width:760px){#comprar .in{grid-template-columns:minmax(0,1fr);padding-block:20px 60px}#comprar .palco{order:-1;height:52svh}#comprar .btn{width:100%}.preco div:last-child{width:100%}}
+#autora{background:#040812}#autora .in{padding-block:clamp(56px,7vw,90px);display:grid;grid-template-columns:1fr 1.4fr;gap:20px 56px}#autora a{color:var(--cyan)}#autora p+p{margin-top:14px}
+@media(max-width:700px){#autora .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:#02040a;font-size:15px;color:var(--soft)}footer .in{padding-block:22px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px}footer a{padding-block:10px}
+</style>
+<section id="comprar"><div class="in"><div><h2 id="prazo">Pré-venda até 01/02/2027</h2>
+<div class="rel" id="rel"><div><span class="num" id="rd">46</span>dias</div><div><span class="num" id="rh">00</span>horas</div><div><span class="num" id="rm">00</span>min</div><div><span class="num" id="rs">00</span>seg</div></div>
+<div class="preco"><div><span>Preço normal</span><s class="antes">R$ 179,90</s></div><div><span class="rot">Pré-venda</span><span class="num">R$ 124,90</span></div></div>
+<a class="btn" data-loja href="https://flyve.com.br/1559/projeto-kalac-o-cluster-edicao-de-luxo">Comprar na Editora Flyve</a></div>
+<a class="palco pega" data-cena="livro" data-loja href="https://flyve.com.br/1559/projeto-kalac-o-cluster-edicao-de-luxo" draggable="false" aria-label="Livro em 3D. Comprar na Editora Flyve"><img src="img/livro.webp" alt=""><span class="dica">Toque no livro para comprar.</span></a></div></section>
+<section id="autora"><div class="in"><h2>Zazá JS</h2><div><p>Escritora de Curitiba, autora de <i>O Balanço do Salgueiro</i> (2023) e <i>O Balanço das Rosas</i> (2024), publicados pela Editora Flyve.</p><p>Acompanhe a autora no Instagram: <a href="https://www.instagram.com/autorazaza/">@autorazaza</a></p></div></div></section>
+<footer><div class="in"><span>Projeto Kalac, o Cluster. Zazá JS, Editora Flyve.</span><a href="https://www.instagram.com/autorazaza/">@autorazaza</a><a href="https://www.instagram.com/editoraflyve/">@editoraflyve</a><span>Conteúdo para maiores de 18 anos.</span></div></footer>
+
+<script>
+// ===== PARA EDITAR =====
+// Link da página do livro na loja da Flyve (muda todos os botões e o livro 3D):
+const LOJA='https://flyve.com.br/1559/projeto-kalac-o-cluster-edicao-de-luxo';
+// Unidades vendidas, para acender a barra das conquistas (null = barra apagada):
+const VENDIDAS=null;
+const FIM=new Date('2027-02-02T00:00:00-03:00');
+// =======================
+{
+document.querySelectorAll('[data-loja]').forEach(a=>a.href=LOJA);
+if(VENDIDAS!=null)document.getElementById('barra').style.width=Math.min(100,VENDIDAS/5)+'%';
+const $=i=>document.getElementById(i),z=n=>String(n).padStart(2,'0');
+const tic=()=>{const s=Math.floor((FIM-Date.now())/1000);if(s<=0){$('prazo').textContent='Pré-venda encerrada';$('rel').hidden=true;$('rel').style.display='none';return}
+$('rd').textContent=Math.floor(s/86400);$('rh').textContent=z(Math.floor(s/3600)%24);$('rm').textContent=z(Math.floor(s/60)%60);$('rs').textContent=z(s%60);setTimeout(tic,1000)};tic();
+}
+</script>
+<script src="three.min.js"></script><script src="texturas.js"></script><script src="cena.js"></script>
+</body></html>
